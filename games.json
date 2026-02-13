@@ -1,0 +1,483 @@
+{
+    "3GRGUM": {
+        "codigo_partida": "3GRGUM",
+        "longitud": 4,
+        "jugadorA": {
+            "secreto": "1986",
+            "intentos": [
+                {
+                    "numero": "9876",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 0
+                    }
+                }
+            ]
+        },
+        "jugadorB": {
+            "secreto": "1234",
+            "intentos": [
+                {
+                    "numero": "4567",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 1
+                    }
+                }
+            ]
+        },
+        "turno": "A",
+        "terminada": false,
+        "ganador": null
+    },
+    "UZRH3S": {
+        "codigo_partida": "UZRH3S",
+        "longitud": 4,
+        "jugadorA": {
+            "secreto": "1234",
+            "intentos": []
+        },
+        "jugadorB": {
+            "secreto": "9876",
+            "intentos": []
+        },
+        "turno": "A",
+        "terminada": false,
+        "ganador": null
+    },
+    "AXM25L": {
+        "codigo_partida": "AXM25L",
+        "longitud": 4,
+        "jugadorA": {
+            "secreto": "1234",
+            "intentos": [
+                {
+                    "numero": "1234",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "4321",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "9832",
+                    "resultado": {
+                        "verdes": 2,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "9874",
+                    "resultado": {
+                        "verdes": 3,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "9872",
+                    "resultado": {
+                        "verdes": 3,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "9876",
+                    "resultado": {
+                        "verdes": 4,
+                        "rojos": 0
+                    }
+                }
+            ]
+        },
+        "jugadorB": {
+            "secreto": "9876",
+            "intentos": [
+                {
+                    "numero": "4567",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "6789",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "1235",
+                    "resultado": {
+                        "verdes": 3,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "4321",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 4
+                    }
+                },
+                {
+                    "numero": "1235",
+                    "resultado": {
+                        "verdes": 3,
+                        "rojos": 0
+                    }
+                }
+            ]
+        },
+        "turno": "A",
+        "terminada": true,
+        "ganador": "A"
+    },
+    "BBLW6T": {
+        "codigo_partida": "BBLW6T",
+        "longitud": 4,
+        "jugadorA": {
+            "secreto": "1234",
+            "intentos": []
+        },
+        "jugadorB": {
+            "secreto": null,
+            "intentos": []
+        },
+        "turno": "A",
+        "terminada": false,
+        "ganador": null
+    },
+    "SKX3FF": {
+        "codigo_partida": "SKX3FF",
+        "longitud": 4,
+        "jugadorA": {
+            "nombre": "Fredy",
+            "secreto": "1234",
+            "intentos": [
+                {
+                    "numero": "5678",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "6321",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 1
+                    }
+                }
+            ]
+        },
+        "jugadorB": {
+            "nombre": "Irina",
+            "secreto": "9876",
+            "intentos": [
+                {
+                    "numero": "4321",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 4
+                    }
+                },
+                {
+                    "numero": "2147",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 3
+                    }
+                }
+            ]
+        },
+        "turno": "A",
+        "terminada": false,
+        "ganador": null
+    },
+    "52979J": {
+        "codigo_partida": "52979J",
+        "longitud": 4,
+        "jugadorA": {
+            "nombre": "Fredy",
+            "secreto": "1234",
+            "intentos": []
+        },
+        "jugadorB": {
+            "nombre": null,
+            "secreto": null,
+            "intentos": []
+        },
+        "turno": "A",
+        "terminada": false,
+        "ganador": null
+    },
+    "TREZGB": {
+        "codigo_partida": "TREZGB",
+        "longitud": 4,
+        "jugadorA": {
+            "nombre": "Fredy",
+            "secreto": "2810",
+            "intentos": [
+                {
+                    "numero": "5639",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "5632",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "1478",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "7564",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "6539",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "3659",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 2
+                    }
+                }
+            ]
+        },
+        "jugadorB": {
+            "nombre": "Irina",
+            "secreto": "8369",
+            "intentos": [
+                {
+                    "numero": "2578",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "2359",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "2145",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "2785",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "2869",
+                    "resultado": {
+                        "verdes": 2,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "2810",
+                    "resultado": {
+                        "verdes": 4,
+                        "rojos": 0
+                    }
+                }
+            ]
+        },
+        "turno": "B",
+        "terminada": true,
+        "ganador": "B"
+    },
+    "ZUDW62": {
+        "codigo_partida": "ZUDW62",
+        "longitud": 4,
+        "jugadorA": {
+            "nombre": "Fredy",
+            "secreto": "2017",
+            "intentos": [
+                {
+                    "numero": "1234",
+                    "resultado": {
+                        "verdes": 2,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "1256",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "1243",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 3
+                    }
+                },
+                {
+                    "numero": "3215",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 3
+                    }
+                },
+                {
+                    "numero": "2134",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 3
+                    }
+                },
+                {
+                    "numero": "4231",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 4
+                    }
+                },
+                {
+                    "numero": "2431",
+                    "resultado": {
+                        "verdes": 0,
+                        "rojos": 4
+                    }
+                },
+                {
+                    "numero": "1243",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 3
+                    }
+                },
+                {
+                    "numero": "1432",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 3
+                    }
+                },
+                {
+                    "numero": "1342",
+                    "resultado": {
+                        "verdes": 2,
+                        "rojos": 2
+                    }
+                }
+            ]
+        },
+        "jugadorB": {
+            "nombre": "Irina",
+            "secreto": "1324",
+            "intentos": [
+                {
+                    "numero": "2789",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "2941",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "2693",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "2570",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "2758",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "2607",
+                    "resultado": {
+                        "verdes": 2,
+                        "rojos": 1
+                    }
+                },
+                {
+                    "numero": "2670",
+                    "resultado": {
+                        "verdes": 1,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "2063",
+                    "resultado": {
+                        "verdes": 2,
+                        "rojos": 0
+                    }
+                },
+                {
+                    "numero": "2071",
+                    "resultado": {
+                        "verdes": 2,
+                        "rojos": 2
+                    }
+                },
+                {
+                    "numero": "2017",
+                    "resultado": {
+                        "verdes": 4,
+                        "rojos": 0
+                    }
+                }
+            ]
+        },
+        "turno": "B",
+        "terminada": true,
+        "ganador": "B"
+    }
+}
